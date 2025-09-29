@@ -1,0 +1,114 @@
+.sidebar{
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 224px;
+  background-color: rgb(16, 16, 16);
+ 
+}
+.top-section{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  cursor: pointer;
+}
+.brototype-logo{
+  width: 150px;
+  padding: 24px;
+  margin-top: 16px;
+  
+}
+.button-1{
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  padding-left: 25px;
+  margin-left: 5px;
+  width: 208px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.dashboard-img{
+  width: 24px;
+  height: 24px;
+}
+.button-1:focus{
+  background-color: rgba(97, 0, 255, 0.5);
+  color: white;
+  transition: 0.1s;
+  outline: 0;
+}
+.button-1-text{
+  margin-left: 5px;
+  font-size: 14px;
+}
+.button-2-text{
+  color: rgba(255, 255, 255, 0.7);
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+.middile-section{
+  margin-top: 55px;
+}
+.bottom-section{
+  margin-top: 245px;
+  display: flex;
+  flex-direction: column;
+}
+.button-p{
+  margin-left: 2px;
+}
+.button-bottom{
+  background: none;
+  border: none;
+  color: white;
+  font-weight: 600;
+  display:flex;
+  align-items: center;
+  padding-left: 25px;
+  margin-left: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.button-bottom img{
+    padding: 4px;
+    border-radius: 50%;
+}
+.color-change{
+  color: white;
+}
+.color-change:hover{
+  color: #fde150;
+}
+.color-change:hover img{
+  background-color: #292524;
+  color: #fde150;
+}
+.button-last-text{
+  margin-left: 5px;
+  font-size: 16px;
+  color: white;
+}
+.button-last-text:hover{
+  color: #ef4444;
+}
+.shutdown-icon{
+  height: 24px;
+  width: 24px;
+  margin-left: 4px;
+}
+.grid-icon{
+  width: 24px;
+  height: 24px;
+}
+.telegram-icon{
+  height: 18px;
+  width: 18px;
+}
+
+
